@@ -1,0 +1,14 @@
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\bin\Debug\net10.0\CSharpPractice.exe
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\bin\Debug\net10.0\CSharpPractice.deps.json
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\bin\Debug\net10.0\CSharpPractice.runtimeconfig.json
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\bin\Debug\net10.0\CSharpPractice.dll
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\bin\Debug\net10.0\CSharpPractice.pdb
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\CSharpPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\CSharpPractice.AssemblyInfoInputs.cache
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\CSharpPractice.AssemblyInfo.cs
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\CSharpPractice.csproj.CoreCompileInputs.cache
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\CSharpPractice.dll
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\refint\CSharpPractice.dll
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\CSharpPractice.pdb
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\CSharpPractice.genruntimeconfig.cache
+C:\Users\KIIT0001\source\repos\CSharpPractice\CSharpPractice\obj\Debug\net10.0\ref\CSharpPractice.dll
